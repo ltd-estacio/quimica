@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowLeft, Beaker } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 
 interface ProfessionalHeaderProps {
   title: string
@@ -42,7 +42,7 @@ export default function ProfessionalHeader({
           
           <div className="ml-8 flex items-center space-x-3">
             <Link href="/" className="flex items-center space-x-2">
-              <Beaker className="h-6 w-6 text-blue-400" />
+              <img src="/icon.svg" alt="" width={28} height={28} className="h-7 w-7" />
               <span className="text-lg font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
                 QuímicaMax
               </span>

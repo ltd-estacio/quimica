@@ -1,0 +1,12 @@
+import { ELEMENTOS } from "./elementos"; import { INDICADORES } from "./chama";
+export type Cartao = { id: string; frente: string; verso: string; nota?: string };
+const ION: [string, string][] = [["NH4^+", "amônio"], ["NO3^-", "nitrato"], ["NO2^-", "nitrito"], ["SO4^2-", "sulfato"], ["SO3^2-", "sulfito"], ["CO3^2-", "carbonato"], ["HCO3^-", "bicarbonato"], ["PO4^3-", "fosfato"], ["OH^-", "hidróxido"], ["CN^-", "cianeto"], ["ClO^-", "hipoclorito"], ["ClO3^-", "clorato"], ["MnO4^-", "permanganato"], ["CrO4^2-", "cromato"], ["Cr2O7^2-", "dicromato"], ["CH3COO^-", "acetato"], ["S^2-", "sulfeto"], ["Fe^2+", "ferro(II)"], ["Fe^3+", "ferro(III)"], ["Cu^2+", "cobre(II)"]];
+const COMP: [string, string, string][] = [["HCl", "ácido clorídrico", "Está no suco gástrico."], ["H2SO4", "ácido sulfúrico", "Está na bateria do carro."], ["HNO3", "ácido nítrico", "Faz fertilizantes."], ["CH3COOH", "ácido acético", "É o ácido do vinagre."], ["H3PO4", "ácido fosfórico", "Está em refrigerantes de cola."], ["NaOH", "hidróxido de sódio", "Soda cáustica."], ["Ca(OH)2", "hidróxido de cálcio", "Cal hidratada."], ["Mg(OH)2", "hidróxido de magnésio", "Leite de magnésia."], ["NH3", "amônia", "Em água, o amoníaco."], ["NaHCO3", "bicarbonato de sódio", "Faz o bolo crescer."], ["CaCO3", "carbonato de cálcio", "Giz, mármore e casca de ovo."], ["NaClO", "hipoclorito de sódio", "Água sanitária."], ["H2O2", "peróxido de hidrogênio", "Água oxigenada."], ["CaO", "óxido de cálcio", "Cal virgem."], ["CO", "monóxido de carbono", "Tóxico e sem cheiro."]];
+export const BARALHOS: { id: string; nome: string; frase: string; cartoes: Cartao[] }[] = [
+  { id: "simbolos", nome: "Símbolos", frase: "Os 56 primeiros elementos e mais alguns que caem em prova.", cartoes: ELEMENTOS.filter((e) => e.z <= 56 || ["W", "Pt", "Au", "Hg", "Pb", "Bi", "Rn", "Ra", "U", "Pu"].includes(e.s)).map((e) => ({ id: `s-${e.s}`, frente: e.s, verso: e.nome, nota: `Número atômico ${e.z}` })) },
+  { id: "ions", nome: "Íons", frase: "Nome e carga dos íons mais usados.", cartoes: ION.map(([a, b]) => ({ id: `i-${b}`, frente: a, verso: b })) },
+  { id: "compostos", nome: "Substâncias", frase: "Fórmulas do dia a dia.", cartoes: COMP.map(([a, b, c]) => ({ id: `c-${a}`, frente: a, verso: b, nota: c })) },
+  { id: "indicadores", nome: "Indicadores", frase: "Onde cada um muda de cor.", cartoes: INDICADORES.map((i) => ({ id: `d-${i.id}`, frente: i.nome, verso: i.texto })) },
+];
+/** Caixa 0 volta hoje; as outras voltam depois de 1, 3, 7, 16 e 35 dias. */
+export const DIAS = [0, 1, 3, 7, 16, 35];

@@ -1,0 +1,2 @@
+import sharp from "sharp"; import { readFileSync, statSync } from "node:fs"; const d = process.argv[2];
+for (const f of JSON.parse(readFileSync("lib/fotos.json"))) { try { await sharp(`${d}/b-${f.id}.jpg`).rotate().resize(1280, 1000, { fit: "inside", withoutEnlargement: true }).webp({ quality: 74 }).toFile(`public/fotos/${f.id}.webp`); console.log(f.id, statSync(`public/fotos/${f.id}.webp`).size >> 10); } catch (e) { console.log(f.id, e.message); } }

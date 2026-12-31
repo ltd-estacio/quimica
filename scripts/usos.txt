@@ -1,0 +1,118 @@
+H|Hidrogênio|Combustível de foguetes e matéria-prima da amônia dos fertilizantes. É o átomo mais comum do universo.
+He|Hélio|Enche balões e resfria os ímãs dos aparelhos de ressonância magnética.
+Li|Lítio|Está nas baterias de celulares e carros elétricos e em remédios para o transtorno bipolar.
+Be|Berílio|Deixa ligas de cobre mais duras e faz as janelas dos tubos de raios X. O pó é tóxico.
+B|Boro|Entra no vidro que aguenta calor, em detergentes e nas barras de controle de reatores.
+C|Carbono|Forma os seres vivos, o grafite do lápis, o diamante e os plásticos.
+N|Nitrogênio|É 78% do ar. Vira fertilizante e, líquido, congela alimentos e amostras.
+O|Oxigênio|É 21% do ar e sustenta a respiração e a queima. Também é o elemento mais comum da crosta da Terra.
+F|Flúor|Na forma de fluoreto, protege os dentes. Também está no revestimento antiaderente das panelas.
+Ne|Neônio|Dá a luz vermelha alaranjada dos letreiros.
+Na|Sódio|Metade do sal de cozinha, ao lado do cloro. Conduz os sinais dos nervos.
+Mg|Magnésio|Fica no centro da clorofila e faz ligas leves. Queima com luz branca intensa.
+Al|Alumínio|Latas, janelas, aviões e cabos de energia. Reciclar gasta cerca de 5% da energia da produção.
+Si|Silício|Base dos chips e das placas solares. Com o oxigênio, forma a areia e o vidro.
+P|Fósforo|Está nos ossos, no DNA e nos fertilizantes. A lixa da caixa de fósforos tem fósforo vermelho.
+S|Enxofre|Vira ácido sulfúrico e endurece a borracha dos pneus.
+Cl|Cloro|Desinfeta a água e entra no PVC e no sal de cozinha.
+Ar|Argônio|Gás que protege a solda e enche lâmpadas, porque quase não reage.
+K|Potássio|Nutriente das plantas e dos músculos. Está na banana e nos fertilizantes.
+Ca|Cálcio|Ossos, dentes, cascas de ovo, cimento e giz.
+Sc|Escândio|Uma pequena parte dele fortalece ligas de alumínio de bicicletas e aviões.
+Ti|Titânio|Próteses e peças de avião. O óxido é o branco das tintas e do protetor solar.
+V|Vanádio|Deixa o aço de ferramentas mais resistente e acelera a produção do ácido sulfúrico.
+Cr|Cromo|Faz o aço inox não enferrujar e dá o brilho das peças cromadas.
+Mn|Manganês|Entra em quase todo aço e nas pilhas comuns.
+Fe|Ferro|O metal mais usado do mundo. Também leva o oxigênio no sangue, dentro da hemoglobina.
+Co|Cobalto|Baterias, ímãs, o azul de vidros e a vitamina B12.
+Ni|Níquel|Aço inox, moedas e baterias recarregáveis. Muita gente tem alergia a ele.
+Cu|Cobre|Fios elétricos e canos. Com estanho faz o bronze; com zinco, o latão.
+Zn|Zinco|Cobre o aço galvanizado e o protege da ferrugem. Também é um nutriente.
+Ga|Gálio|Derrete na mão, perto dos 30 °C. Está nos LEDs e em chips rápidos.
+Ge|Germânio|Fibras ópticas e lentes de infravermelho. Foi previsto por Mendeleev antes de ser achado.
+As|Arsênio|Tóxico. Hoje entra em semicondutores, com o gálio.
+Se|Selênio|Nutriente em dose mínima, presente na castanha-do-pará. Também tira a cor verde do vidro.
+Br|Bromo|Um dos dois elementos líquidos à temperatura ambiente. Entra em produtos que retardam o fogo.
+Kr|Criptônio|Usado em lâmpadas especiais e entre vidros de janelas que isolam o calor.
+Rb|Rubídio|Marca o tempo em relógios atômicos. Reage com a água de forma violenta.
+Sr|Estrôncio|Dá o vermelho dos fogos de artifício.
+Y|Ítrio|Está em LEDs brancos, lasers e supercondutores.
+Zr|Zircônio|Reveste o combustível de reatores. O óxido faz coroas de dente.
+Nb|Nióbio|Fortalece o aço em quantidades pequenas. A maior parte do mundo vem do Brasil, de Araxá.
+Mo|Molibdênio|Aços que aguentam calor e lubrificantes secos.
+Tc|Tecnécio|Primeiro elemento feito pelo ser humano. É o mais usado em exames de medicina nuclear.
+Ru|Rutênio|Contatos elétricos e catalisadores.
+Rh|Ródio|Fica no catalisador dos carros e transforma óxidos de nitrogênio em gás nitrogênio.
+Pd|Paládio|Catalisador de carros e de reações orgânicas. Absorve muito hidrogênio.
+Ag|Prata|O melhor condutor de eletricidade entre os metais. Joias, espelhos e contatos.
+Cd|Cádmio|Baterias antigas e pigmento amarelo. É tóxico e seu uso vem caindo.
+In|Índio|Faz a camada transparente que conduz eletricidade nas telas de toque.
+Sn|Estanho|Reveste latas de aço e é a base da solda eletrônica.
+Sb|Antimônio|Retarda o fogo em plásticos e endurece o chumbo de baterias.
+Te|Telúrio|Placas solares finas e ligas de cobre fáceis de usinar.
+I|Iodo|A tireoide precisa dele, por isso o sal é iodado. Também é antisséptico.
+Xe|Xenônio|Faróis, flashes e motores de sondas espaciais.
+Cs|Césio|Define o segundo: 9.192.631.770 oscilações do césio-133.
+Ba|Bário|O sulfato serve de contraste em raios X. Dá o verde dos fogos de artifício.
+La|Lantânio|Lentes de câmera e baterias de carros híbridos.
+Ce|Cério|Está na pedra dos isqueiros e no polimento de vidro.
+Pr|Praseodímio|Ímãs fortes e o vidro de óculos de soldador.
+Nd|Neodímio|Faz os ímãs mais fortes, usados em fones, motores e turbinas de vento.
+Pm|Promécio|Radioativo e quase inexistente na natureza. Já foi usado em tintas que brilham.
+Sm|Samário|Ímãs que aguentam calor e remédio para dor em metástases ósseas.
+Eu|Európio|Dá o vermelho das telas e as marcas que brilham nas notas de euro.
+Gd|Gadolínio|Contraste nos exames de ressonância magnética.
+Tb|Térbio|Dá o verde de telas e lâmpadas.
+Dy|Disprósio|Mantém os ímãs de motores elétricos fortes mesmo quentes.
+Ho|Hólmio|Lasers de cirurgia, como os que quebram pedras nos rins.
+Er|Érbio|Reforça o sinal de luz nas fibras ópticas de longa distância.
+Tm|Túlio|Fonte de raios X portáteis e lasers.
+Yb|Itérbio|Lasers potentes e relógios atômicos muito precisos.
+Lu|Lutécio|Detectores de exames PET e tratamento de tumores com lutécio-177.
+Hf|Háfnio|Barras de controle de reatores e transistores modernos.
+Ta|Tântalo|Capacitores minúsculos de celulares e implantes.
+W|Tungstênio|Tem o maior ponto de fusão entre os metais. Brocas e antigos filamentos de lâmpada.
+Re|Rênio|Ligas das turbinas de avião a jato.
+Os|Ósmio|O elemento mais denso. O óxido é volátil e muito tóxico.
+Ir|Irídio|Resiste à corrosão. Uma camada dele nas rochas marca o impacto ligado ao fim dos dinossauros.
+Pt|Platina|Catalisadores, joias e remédios contra o câncer, como a cisplatina.
+Au|Ouro|Não enferruja. Joias, reservas de bancos e contatos eletrônicos.
+Hg|Mercúrio|Metal líquido à temperatura ambiente. Tóxico, saiu dos termômetros vendidos no Brasil.
+Tl|Tálio|Muito tóxico. Usado em lentes de infravermelho e em exames do coração.
+Pb|Chumbo|Baterias de carro e proteção contra raios X. É tóxico e saiu da gasolina e das tintas.
+Bi|Bismuto|Remédios para o estômago e cristais coloridos. É pouco tóxico para um metal pesado.
+Po|Polônio|Descoberto por Marie e Pierre Curie. Muito radioativo.
+At|Astato|O elemento natural mais raro da crosta. Estudado para tratar câncer.
+Rn|Radônio|Gás radioativo que sai do solo e pode se acumular em porões.
+Fr|Frâncio|Dura minutos: o isótopo mais estável some pela metade em 22 minutos.
+Ra|Rádio|Já fez ponteiros de relógio brilharem, com graves danos a quem os pintava.
+Ac|Actínio|Brilha no escuro. Estudado para o tratamento de tumores.
+Th|Tório|Radioativo e comum. Estudado como combustível nuclear.
+Pa|Protactínio|Raro, tóxico e radioativo. Ajuda a datar sedimentos do mar.
+U|Urânio|Combustível das usinas nucleares, como as de Angra dos Reis.
+Np|Netúnio|Primeiro elemento além do urânio. Usado em detectores de nêutrons.
+Pu|Plutônio|Combustível nuclear e fonte de energia de sondas como as Voyager.
+Am|Amerício|Está em detectores de fumaça de alguns países.
+Cm|Cúrio|Homenagem aos Curie. Fonte de radiação em sondas que analisam rochas de Marte.
+Bk|Berquélio|Serve para criar elementos mais pesados, como o tenessino.
+Cf|Califórnio|Fonte de nêutrons para achar petróleo e dar partida em reatores.
+Es|Einstênio|Achado nos restos da primeira bomba de hidrogênio, em 1952.
+Fm|Férmio|Também veio dos restos do teste de 1952. Só existe em quantidades mínimas.
+Md|Mendelévio|Homenagem a Mendeleev, autor da tabela periódica. Só para pesquisa.
+No|Nobélio|Homenagem a Alfred Nobel. Só para pesquisa.
+Lr|Laurêncio|Homenagem a Ernest Lawrence, inventor do cíclotron. Só para pesquisa.
+Rf|Rutherfórdio|Homenagem a Ernest Rutherford, que descobriu o núcleo do átomo.
+Db|Dúbnio|Nome da cidade russa de Dubna, onde fica um dos laboratórios que o fizeram.
+Sg|Seabórgio|Homenagem a Glenn Seaborg, que participou da descoberta de dez elementos.
+Bh|Bóhrio|Homenagem a Niels Bohr, autor do modelo de camadas do átomo.
+Hs|Hássio|Nome do estado alemão de Hesse, onde foi criado.
+Mt|Meitnério|Homenagem a Lise Meitner, que explicou a fissão nuclear.
+Ds|Darmstádtio|Nome da cidade alemã de Darmstadt, onde foi criado.
+Rg|Roentgênio|Homenagem a Wilhelm Röntgen, que descobriu os raios X.
+Cn|Copernício|Homenagem a Nicolau Copérnico.
+Nh|Nihônio|Nome do Japão em japonês. Foi o primeiro elemento descoberto na Ásia.
+Fl|Fleróvio|Nome do laboratório Flerov, em Dubna.
+Mc|Moscóvio|Nome da região de Moscou.
+Lv|Livermório|Nome do laboratório de Livermore, nos Estados Unidos.
+Ts|Tenessino|Nome do estado do Tennessee, nos Estados Unidos.
+Og|Oganessônio|Homenagem a Yuri Oganessian. É o elemento mais pesado já feito.

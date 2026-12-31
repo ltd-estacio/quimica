@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import { Faixa } from "@/components/site/pecas";
+import { Falar } from "@/components/site/falar";
+import { Cena, Rabiscos } from "@/components/site/arte";
+import { SITE } from "@/lib/c/site";
+export const metadata: Metadata = { title: "Contato", description: "Fale com quem faz o Química para Todos pelo chat, ou conheça o LTD Estácio.", alternates: { canonical: "/contato" } };
+export default function Pagina() { return <><Faixa titulo="Contato">Dúvida, erro na conta ou ideia de aula: escreva pelo chat. Quem responde é uma pessoa.</Faixa><section className="secao isolate overflow-clip"><Rabiscos cor="#8a857a" op={0.2} itens={[["benzeno", 92, 10, 1.6], ["balao", 48, 80, 1.3, 12]]} /><div className="dentro duas"><div className="caixa grao" style={{ ["--fundo-g" as string]: "#d7eefb" }}><Cena id="repolho-roxo" className="w-full" /></div><div><h2 className="h2" data-tit>Mande a sua pergunta</h2><p className="mb-8 mt-5 text-[19px]">Se for um erro, diga em que página estava e o que esperava ver. Não envie documentos nem dados de saúde.</p><Falar>Abrir o chat</Falar><dl className="mt-12">{[["LTD Estácio", "ltdestacio.com.br", SITE.ltd], ["Código e problemas técnicos", "github.com/estevam5s/quimica", SITE.repo], ["Privacidade", "Como tratamos a conversa", "/legal/privacidade"]].map(([a, b, h]) => <div key={a} className="border-t-2 border-dashed border-[#cfcfcf] py-4"><dt>{a}</dt><dd><a className="elo text-[20px]" href={h}>{b}</a></dd></div>)}</dl></div></div></section></>; }

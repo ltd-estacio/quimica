@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource-variable/fredoka";
+@import "@fontsource/amatic-sc/700.css";
+@import "./painel.css";
+@import "./site.css";
+@theme {
+  --font-sans: "Geist Variable", "Helvetica Neue", system-ui, sans-serif; --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --color-ink: #0a0a0a; --color-slate: #525252; --color-muted: #6b6b6b; --color-faint: #a1a1a1; --color-line: #ebebeb; --color-line-2: #f2f2f2; --color-soft: #fafafa;
+  --color-brand: #b43b0a; --color-brand-700: #8f2d05; --color-brand-400: #f15f25; --color-brand-200: #ffd0b8; --color-brand-50: #fff3ec;
+  --color-ok: #107a3c; --color-ok-bg: #e6f6ec; --color-warn: #8a4b00; --color-warn-bg: #fff4e0; --color-bad: #c0141c; --color-bad-bg: #ffebec;
+}
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body { color: var(--color-ink); background: #fff; }
+.btn { display: inline-flex; align-items: center; gap: .4rem; border-radius: 6px; font-weight: 500; font-size: 14px; padding: .55rem .95rem; transition: background .15s, color .15s, box-shadow .15s; white-space: nowrap; }
+.btn-sm { font-size: 13px; padding: .38rem .7rem; }
+.btn:disabled { opacity: .55; }
+.input { outline: none; }

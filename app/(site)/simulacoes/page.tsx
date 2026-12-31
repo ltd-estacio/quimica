@@ -1,0 +1,12 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Icone } from "@/components/icone";
+import { Balao } from "@/components/site/arte";
+import { Cabeca, Chamada, Faixa } from "@/components/site/pecas";
+import { Demos } from "@/components/site/vivos";
+import { GRUPOS } from "@/lib/telas";
+export const metadata: Metadata = { title: "Simulações de química", description: "Laboratório virtual: titulação com curva de pH, gases, equilíbrio, velocidade, decaimento, teste de chama e moléculas em 3D.", alternates: { canonical: "/simulacoes" } };
+const VER: Record<string, string> = { titulacao: "Repare como o pH quase não muda no começo e salta perto da equivalência.", "caixa-de-gas": "Dobre a temperatura em kelvin e a pressão dobra junto.", equilibrio: "Comprima a seringa: a cor escurece, mas a parte dissociada diminui.", cinetica: "Na ordem 1, a meia-vida não depende de quanto havia no começo.", decaimento: "Com poucos núcleos restantes, o sorteio se afasta da curva.", chama: "Peça a amostra misteriosa e descubra o metal pelas linhas.", moleculas: "Compare a água, torta, com o gás carbônico, reto." };
+export default function Pagina() { const g = GRUPOS.find((x) => x.id === "laboratorio")!; return <><Faixa titulo="Simulações" cor="#4a3f92" arte={<Balao />}>Um laboratório na tela, sem vidro para quebrar. As equações por trás são as mesmas das aulas.</Faixa>
+  <section className="secao"><div className="dentro"><div className="mb-12"><Cabeca sobre="Prévia">Gire a molécula,<br />troque o metal</Cabeca></div><Demos /></div></section>
+  <section className="secao pt-0"><div className="dentro"><div className="mb-12"><Cabeca centro sobre="O que observar">Sete simulações</Cabeca></div><div className="grade" data-fila>{g.telas.map((t, i) => <Link key={t.href} href={t.href} className="cartao grao" style={{ ["--fundo-g" as string]: ["#e7dcff", "#d7eefb", "#ffe1d1", "#fff0c2", "#dcf3dc", "#ffd9e2", "#d7eefb"][i] }}><Icone nome={t.icone} className="size-14 text-[#111]" strokeWidth={1.4} /><b className="h3 mt-5 block">{t.nome}</b><span className="mb-6 mt-2 block text-[#33383a]">{VER[t.href.split("/")[2]]}</span><span className="pe-cartao" style={{ borderColor: "#777" }}><span>Abrir</span></span></Link>)}</div></div></section><Chamada titulo="Leve para a bancada" texto="Os mesmos temas, em roteiros com material de verdade." href="/experimentos" botao="Ver experimentos" /></>; }

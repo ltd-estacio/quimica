@@ -1,17 +1,9 @@
 import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  output: 'export',
-  trailingSlash: true,
-  images: {
-    unoptimized: true
-  },
-  distDir: 'out',
-  basePath: '',
-  assetPrefix: '',
-  env: {
-    NEXT_PUBLIC_APP_URL: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3005'
-  }
-};
-
-export default nextConfig;
+const cabecalhos = [
+  { key: "Content-Security-Policy", value: `default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://sistemas.estevamsouza.com.br; connect-src 'self' https://sistemas.estevamsouza.com.br; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'` },
+  { key: "Strict-Transport-Security", value: "max-age=31536000" }, { key: "X-Content-Type-Options", value: "nosniff" }, { key: "X-Frame-Options", value: "DENY" }, { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" }, { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+];
+const config: NextConfig = { poweredByHeader: false,
+  async headers() { return [{ source: "/(.*)", headers: cabecalhos }, { source: "/painel/:p*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }]; },
+  async redirects() { return ([["/cursos", "/aulas"], ["/cursos/:p*", "/aulas"], ["/laboratorio", "/simulacoes"], ["/analytics", "/painel/progresso"], ["/ai-tutor", "/painel/exercicios"], ["/search", "/tabela-periodica"], ["/dashboard", "/painel"], ["/sobre", "/projeto"]] as const).map(([source, destination]) => ({ source, destination, permanent: true })); } };
+export default config;
